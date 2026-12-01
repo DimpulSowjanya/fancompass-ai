@@ -4,7 +4,7 @@
   "description": "Deterministic Navigation & Gemini AI Layer for FanCompass AI",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
+    "dev": "tsx watch src/server.js",
     "build": "tsc",
     "start": "node dist/server.js",
     "test": "jest"
